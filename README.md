@@ -1,0 +1,2 @@
+# SmartSnapperDoc
+Smart Snapper Documentation
